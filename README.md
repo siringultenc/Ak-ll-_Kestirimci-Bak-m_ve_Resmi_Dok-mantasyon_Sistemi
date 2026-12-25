@@ -96,8 +96,8 @@ Artık tüm cihazlar ücretsiz olarak kendi Google E-Tablonuz üzerinden senkron
 
 Firmanıza özel kurulum, mevcut kalite yönetim (ISO 9001 / AS9100) formlarının birebir uyarlanması, PLC/sensör entegrasyonu veya geri bildirimleriniz için iletişime geçebilirsiniz:
 
-* **LinkedIn:** [LinkedIn Profil Linkin](https://www.linkedin.com/in/KULLANICI_ADIN/)
-* **E-posta:** `iletisim@ornek.com`
+* **LinkedIn:** https://www.linkedin.com/in/%C5%9Firin-g%C3%BClten-%C3%A7elikaslan-230583171/
+* **E-posta:** `siringulten12@gmail.com`
 
 ---
 
