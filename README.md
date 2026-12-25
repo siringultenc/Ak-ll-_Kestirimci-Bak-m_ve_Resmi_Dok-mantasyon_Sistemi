@@ -10,8 +10,7 @@
 
 Kağıt ve dağınık Excel dosyalarındaki bakım takibini dijitalleştirir, sensör verileriyle makine sağlık durumunu izler ve denetimlere (ISO 9001, AS9100, İSG vb.) uygun **ıslak imzalı A4 resmi bakım formu** üretir.
 
-> 🔗 **Canlı Demo:** [Uygulamayı Tarayıcıda Dene](https://KULLANICI_ADIN.github.io/REPO_ADIN/)  
-> *(İlk açılışta kendi firma adınızı ve logonuzu yükleyerek 1 dakikada test edebilirsiniz.)*
+
 
 ---
 
